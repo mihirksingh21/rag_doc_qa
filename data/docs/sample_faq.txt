@@ -1,0 +1,10 @@
+Acme Corp — FAQ (Internal)
+
+Q: What embedding model does our RAG demo use by default?
+A: HuggingFace BAAI/bge-small-en-v1.5 for local embeddings.
+
+Q: What LLM provider is configured for offline use?
+A: Ollama with llama3.1 when LLM_PROVIDER=ollama.
+
+Q: Who approves security exceptions?
+A: The Security team lead and VP Engineering must both approve exceptions.
